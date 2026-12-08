@@ -1,0 +1,214 @@
+<!-- STICKY HEADER & NAVIGATION (Shell Parity) -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-border-subtle">
+    <div class="max-w-7xl mx-auto px-md lg:px-xl h-20 flex items-center justify-between gap-lg">
+      <a href="/" class="flex items-center gap-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-xs">
+        <div class="w-12 h-12 rounded-xs bg-sage-surface border border-border-subtle overflow-hidden flex items-center justify-center shrink-0">
+          <img src="/brand/logo-78f35b5a5174.png" alt="Charos Services Limited logo" class="w-full h-full object-contain">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-xs text-on-surface tracking-tight">CHAROS</span>
+          <span class="font-caption text-caption text-primary">Services Limited</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-xl">
+        <a href="/" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Home</a>
+        <a href="/about" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">About Us</a>
+
+        <div class="relative">
+          <span class="inline-flex items-center gap-xxs">
+            <a href="/services" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change py-xs">Our Services</a>
+            <button id="services-menu-btn" type="button" aria-expanded="false" aria-controls="services-mega-menu" aria-label="Show service divisions" class="inline-flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">expand_more</span>
+            </button>
+          </span>
+        </div>
+
+        <a href="/industries" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Industries</a>
+        <a href="/projects" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Projects</a>
+        <a href="/#compliance" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Compliance</a>
+        <a href="/contact" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <a href="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-xs rounded-full bg-primary text-on-primary px-xl py-sm hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Request a Consultation</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-border-subtle hover:bg-sage-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="services-mega-menu" class="hidden border-t border-border-subtle bg-surface shadow-md">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl py-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-lg">
+          <a href="/services/it-digital" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">dns</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">IT &amp; Digital Consultancy</h3>
+            <p class="font-body text-caption text-body-ink">Strategy, cloud infrastructure, cybersecurity, ERP &amp; CAFM systems.</p>
+          </a>
+          <a href="/services/health-safety" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">health_and_safety</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">Health, Safety &amp; CDM</h3>
+            <p class="font-body text-caption text-body-ink">Risk assessments, CDM 2015 compliance, environmental &amp; ISO support.</p>
+          </a>
+          <a href="/services/fm-consultancy" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">architecture</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">FM Consultancy</h3>
+            <p class="font-body text-caption text-body-ink">FM audits, procurement, asset lifecycle planning &amp; cost optimisation.</p>
+          </a>
+          <a href="/services/integrated-fm" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">engineering</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">Integrated FM Operations</h3>
+            <p class="font-body text-caption text-body-ink">Hard &amp; soft FM delivery, PPM, helpdesk &amp; statutory compliance.</p>
+          </a>
+          <a href="/services/manufacturing" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">precision_manufacturing</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">Manufacturing &amp; Engineering</h3>
+            <p class="font-body text-caption text-body-ink">Feasibility, factory layout, commissioning &amp; operational readiness.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-border-subtle bg-surface px-md py-lg">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-md">
+        <a href="/" class="font-label text-label-lg text-on-surface">Home</a>
+        <a href="/about" class="font-label text-label-lg text-on-surface">About Us</a>
+        <a href="/services" class="font-label text-label-lg text-on-surface">Our Services</a>
+        <a href="/services/it-digital" class="font-label text-label-md text-on-surface pl-md">01. IT &amp; Digital</a>
+        <a href="/services/health-safety" class="font-label text-label-md text-on-surface pl-md">02. Health, Safety &amp; CDM</a>
+        <a href="/services/fm-consultancy" class="font-label text-label-md text-on-surface pl-md">03. FM Consultancy</a>
+        <a href="/services/integrated-fm" class="font-label text-label-md text-on-surface pl-md">04. Integrated FM</a>
+        <a href="/services/manufacturing" class="font-label text-label-md text-on-surface pl-md">05. Manufacturing</a>
+        <a href="/industries" class="font-label text-label-lg text-on-surface">Industries</a>
+        <a href="/projects" class="font-label text-label-lg text-on-surface">Projects</a>
+              <a href="/insights" class="font-label text-label-lg text-on-surface">Insights</a>
+        <a href="/contact" class="font-label text-label-lg text-on-surface">Contact</a>
+</nav>
+    </div>
+  </header>
+
+  
+  <main id="top" class="flex-1">
+    <section class="bg-sage-surface py-band border-b border-border-subtle">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-md">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-xs font-caption text-caption text-body-ink">
+          <a href="/" class="hover:underline">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-on-sage-surface font-label">Privacy Policy</span>
+        </nav>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-sage-surface text-balance max-w-3xl">Privacy Policy</h1>
+        <p class="font-body text-body-lg text-body-ink max-w-2xl">This policy explains how Charos Services Limited uses personal information when you use this website or ask us to discuss a project.</p>
+        <p class="font-caption text-caption text-body-ink">Last updated 8 December 2026</p>
+      </div>
+    </section>
+    <section class="py-band">
+      <div class="max-w-3xl mx-auto px-md lg:px-xl flex flex-col gap-xl">
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Who we are</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>Charos Services Limited is the controller of personal information collected through this website. Our office is Mataab Business Centre, 11 Henley Street, Birmingham, B11 1JB, United Kingdom. For privacy questions, email <a href="mailto:info@charosservices.co.uk" class="text-primary underline">info@charosservices.co.uk</a> or call +447863192306.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Information we collect</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>We collect the details you choose to give us. The consultation form asks for your name, company, business email, telephone number, country, industry, service division, project type, estimated budget, preferred contact method, and a description of the work. You also confirm that we may use those details to respond. You can contact us by email or telephone instead of using the form.</p><p>Please do not include special-category information, such as health data, in a website enquiry unless it is essential to the request.</p><p>This website does not run its own analytics or advertising tools. Our hosting provider may keep ordinary technical logs, such as an IP address and the page requested, so the site can operate and be kept secure. The contact page embeds Google Maps, and the site loads icon fonts from Google. Those services receive the technical data needed to deliver the map or the icons. See the <a href="/cookie-policy" class="text-primary underline">Cookie Policy</a>.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">How we use it</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><ul class="list-disc pl-lg flex flex-col gap-xs"><li>To reply to your enquiry and pass it to the relevant division.</li><li>To prepare a proposal or carry out work if we are instructed.</li><li>To keep a record of the enquiry and of any engagement that follows.</li><li>To meet legal duties, including tax, accounting, and health and safety duties that apply to a project.</li></ul><p>We do not sell personal information, and we do not use the website form to build a marketing mailing list.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Why we are allowed to use it</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>Where you tick the consent box on the consultation form, we rely on that consent to use the details to respond. You can withdraw consent at any time by emailing us. Withdrawal does not affect use that has already taken place.</p><p>We also rely on the steps needed before a contract, and on our legitimate interest in answering business enquiries and running the website securely. Where the law requires us to keep a record, we rely on that legal duty.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Who we share it with</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>We share information with people who need it for the purpose you contacted us: the Charos team handling the enquiry, suppliers who host or support the website, and professional advisers. We may also disclose information where the law requires it.</p><p>Google receives technical data when the map or icon font is loaded. Their use of that data is covered by Google’s own policies.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Where information is processed</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>We are based in the United Kingdom and we handle enquiries from the UK and elsewhere. If a supplier processes information outside the UK, we use them only where the transfer is permitted by UK data protection law.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">How long we keep it</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>We keep enquiry details while we are dealing with the request. If no engagement follows, we aim to delete or anonymise them within 24 months, unless we need them for longer to establish, exercise, or defend a legal claim. If we are instructed, we keep project records for the life of the work and for any further period required by UK law, including tax and accounting rules.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Your rights</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>You can ask us for a copy of your personal information, to correct it, to delete it, to restrict how we use it, or to object to certain uses. Where we rely on consent, you can withdraw it. Where we rely on a contract or consent, you can ask for a portable copy of the information you gave us.</p><p>To use these rights, email <a href="mailto:info@charosservices.co.uk" class="text-primary underline">info@charosservices.co.uk</a>. You can also complain to the Information Commissioner’s Office at <a href="https://ico.org.uk" class="text-primary underline" target="_blank" rel="noopener noreferrer">ico.org.uk</a>.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Children</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>This website is written for businesses and professional contacts. It is not directed at children, and we do not knowingly collect information from anyone under 18 through the consultation form.</p></div>
+          </section>
+        <section class="flex flex-col gap-sm">
+            <h2 class="font-headline text-headline-sm text-on-surface">Changes</h2>
+            <div class="flex flex-col gap-sm font-body text-body-lg text-body-ink"><p>We will post any update on this page and change the date at the top. The current version applies from that date.</p></div>
+          </section>
+        <div class="flex flex-wrap gap-sm pt-md border-t border-border-subtle">
+            <a href="/privacy-policy" class="inline-flex items-center rounded-full bg-primary text-on-primary px-lg py-xs font-label text-label-md">Privacy Policy</a>
+            <a href="/cookie-policy" class="inline-flex items-center rounded-full border border-border-subtle px-lg py-xs font-label text-label-md text-on-surface hover:text-primary">Cookie Policy</a>
+            <a href="/terms-and-conditions" class="inline-flex items-center rounded-full border border-border-subtle px-lg py-xs font-label text-label-md text-on-surface hover:text-primary">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark-band text-on-dark-band pt-band pb-xxxl border-t border-border-subtle/20">
+    <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-xxxl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-xxxl">
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center gap-sm">
+            <div class="w-11 h-11 rounded-xs bg-sage-surface overflow-hidden flex items-center justify-center shrink-0">
+              <img src="/brand/logo-78f35b5a5174.png" alt="Charos Services Limited logo" class="w-full h-full object-contain">
+            </div>
+            <div>
+              <p class="font-headline text-label-lg text-on-dark-band">CHAROS SERVICES LIMITED</p>
+              <p class="font-caption text-caption text-sage-surface">One Business. Multiple Disciplines.</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-sage-surface/80">Integrated consultancy, facilities management, technical services and manufacturing solutions from concept through ongoing operations.</p>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <h3 class="font-headline text-label-lg text-on-dark-band">Service Divisions</h3>
+          <ul class="flex flex-col gap-xs font-body text-body-md text-sage-surface/80">
+            <li><a href="/services/it-digital" class="hover:text-on-dark-band transition-colors">IT &amp; Digital Consultancy</a></li>
+            <li><a href="/services/health-safety" class="hover:text-on-dark-band transition-colors">Health, Safety &amp; CDM</a></li>
+            <li><a href="/services/fm-consultancy" class="hover:text-on-dark-band transition-colors">Facilities Management Consultancy</a></li>
+            <li><a href="/services/integrated-fm" class="hover:text-on-dark-band transition-colors">Integrated Facilities Management</a></li>
+            <li><a href="/services/manufacturing" class="hover:text-on-dark-band transition-colors">Manufacturing &amp; Engineering</a></li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <h3 class="font-headline text-label-lg text-on-dark-band">Quick Links</h3>
+          <ul class="flex flex-col gap-xs font-body text-body-md text-sage-surface/80">
+            <li><a href="/about" class="hover:text-on-dark-band transition-colors">About Us</a></li>
+            <li><a href="/industries" class="hover:text-on-dark-band transition-colors">Industries We Serve</a></li>
+            <li><a href="/projects" class="hover:text-on-dark-band transition-colors">Projects &amp; Case Studies</a></li>
+            <li><a href="/insights" class="hover:text-on-dark-band transition-colors">Insights &amp; Resources</a></li>
+            <li><a href="/#compliance" class="hover:text-on-dark-band transition-colors">Quality &amp; Compliance</a></li>
+            <li><a href="/contact" class="hover:text-on-dark-band transition-colors">Request a Consultation</a></li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <h3 class="font-headline text-label-lg text-on-dark-band">Corporate Details</h3>
+          <ul class="flex flex-col gap-xs font-body text-body-md text-sage-surface/80">
+            <li>Reg No: [Insert Registration Number]</li>
+            <li>Office: Mataab Business Centre, 11 Henley Street, Birmingham, B11 1JB, United Kingdom</li>
+            <li>Email: info@charosservices.co.uk</li>
+            <li>Tel: +447863192306</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-xl border-t border-border-subtle/20 flex flex-col sm:flex-row items-center justify-between gap-md">
+        <p class="font-caption text-caption text-sage-surface/70">© 2026 Charos Services Limited. All rights reserved.</p>
+        <div class="flex items-center gap-lg font-caption text-caption text-sage-surface/80">
+          <a href="/privacy-policy" class="text-on-dark-band">Privacy Policy</a>
+          <a href="/cookie-policy" class="hover:text-on-dark-band">Cookie Policy</a>
+          <a href="/terms-and-conditions" class="hover:text-on-dark-band">Terms &amp; Conditions</a>
+          <a href="#top" aria-label="Back to top" class="inline-flex items-center gap-xxs text-on-dark-band hover:text-sage-surface"><span>Top</span><span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>

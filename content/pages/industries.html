@@ -1,0 +1,315 @@
+<!-- STICKY HEADER & NAVIGATION (Shell Parity) -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-border-subtle">
+    <div class="max-w-7xl mx-auto px-md lg:px-xl h-20 flex items-center justify-between gap-lg">
+      <a href="/" class="flex items-center gap-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-xs">
+        <div class="w-12 h-12 rounded-xs bg-sage-surface border border-border-subtle overflow-hidden flex items-center justify-center shrink-0">
+          <img src="/brand/logo-78f35b5a5174.png" alt="Charos Services Limited logo" class="w-full h-full object-contain">
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-xs text-on-surface tracking-tight">CHAROS</span>
+          <span class="font-caption text-caption text-primary">Services Limited</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-xl">
+        <a href="/" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Home</a>
+        <a href="/about" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">About Us</a>
+
+        <div class="relative">
+          <span class="inline-flex items-center gap-xxs">
+            <a href="/services" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change py-xs">Our Services</a>
+            <button id="services-menu-btn" type="button" aria-expanded="false" aria-controls="services-mega-menu" aria-label="Show service divisions" class="inline-flex items-center justify-center rounded-full text-on-surface hover:text-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">expand_more</span>
+            </button>
+          </span>
+        </div>
+
+        <a href="#top" class="font-label text-label-md text-primary border-b-2 border-primary py-xs">Industries</a>
+        <a href="/projects" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Projects</a>
+        <a href="/#compliance" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Compliance</a>
+        <a href="/contact" class="font-label text-label-md text-on-surface hover:text-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <a href="/contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-xs rounded-full bg-primary text-on-primary px-xl py-sm hover:bg-primary-hover transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Request a Consultation</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface text-on-surface border border-border-subtle hover:bg-sage-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="services-mega-menu" class="hidden border-t border-border-subtle bg-surface shadow-md">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl py-xl">
+        <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-lg">
+          <a href="/services/it-digital" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">dns</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">IT &amp; Digital Consultancy</h3>
+            <p class="font-body text-caption text-body-ink">Strategy, cloud infrastructure, cybersecurity, ERP &amp; CAFM systems.</p>
+          </a>
+          <a href="/services/health-safety" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">health_and_safety</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">Health, Safety &amp; CDM</h3>
+            <p class="font-body text-caption text-body-ink">Risk assessments, CDM 2015 compliance, environmental &amp; ISO support.</p>
+          </a>
+          <a href="/services/fm-consultancy" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">architecture</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">FM Consultancy</h3>
+            <p class="font-body text-caption text-body-ink">FM audits, procurement, asset lifecycle planning &amp; cost optimisation.</p>
+          </a>
+          <a href="/services/integrated-fm" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">engineering</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">Integrated FM Operations</h3>
+            <p class="font-body text-caption text-body-ink">Hard &amp; soft FM delivery, PPM, helpdesk &amp; statutory compliance.</p>
+          </a>
+          <a href="/services/manufacturing" class="group p-md rounded-sm bg-surface-subtle hover:bg-sage-surface border border-border-subtle transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-primary text-headline-sm mb-xs" aria-hidden="true">precision_manufacturing</span>
+            <h3 class="font-headline text-label-lg text-on-surface group-hover:text-primary mb-xxs">Manufacturing &amp; Engineering</h3>
+            <p class="font-body text-caption text-body-ink">Feasibility, factory layout, commissioning &amp; operational readiness.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="hidden lg:hidden border-t border-border-subtle bg-surface px-md py-lg">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-md">
+        <a href="/" class="font-label text-label-lg text-on-surface">Home</a>
+        <a href="/about" class="font-label text-label-lg text-on-surface">About Us</a>
+        <a href="/services" class="font-label text-label-lg text-on-surface">Our Services</a>
+        <a href="/services/it-digital" class="font-label text-label-md text-on-surface pl-md">01. IT &amp; Digital</a>
+        <a href="/services/health-safety" class="font-label text-label-md text-on-surface pl-md">02. Health, Safety &amp; CDM</a>
+        <a href="/services/fm-consultancy" class="font-label text-label-md text-on-surface pl-md">03. FM Consultancy</a>
+        <a href="/services/integrated-fm" class="font-label text-label-md text-on-surface pl-md">04. Integrated FM</a>
+        <a href="/services/manufacturing" class="font-label text-label-md text-on-surface pl-md">05. Manufacturing</a>
+        <a href="#top" class="font-label text-label-lg text-primary">Industries</a>
+        <a href="/projects" class="font-label text-label-lg text-on-surface">Projects</a>
+                <a href="/industries" class="font-label text-label-lg text-on-surface">Industries</a>
+        <a href="/insights" class="font-label text-label-lg text-on-surface">Insights</a>
+<a href="/contact" class="inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-xl py-sm font-label text-label-lg">Request a Consultation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+
+    <!-- HERO -->
+    <section class="relative bg-dark-band text-on-dark-band overflow-hidden">
+      <div class="absolute inset-0">
+        <img src="/media/4b72c96a40c8.jpg" alt="Commercial and industrial sector environments served by Charos" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-dark-band/95 via-dark-band/80 to-dark-band/45"></div>
+      </div>
+      <div class="relative z-10 max-w-7xl mx-auto px-md lg:px-xl py-band">
+        <div class="max-w-3xl py-lg flex flex-col gap-lg">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-xs font-caption text-caption text-sage-surface">
+            <a href="/" class="hover:underline">Home</a>
+            <span aria-hidden="true">/</span>
+            <span class="text-on-dark-band">Industries</span>
+          </nav>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-on-dark-band text-balance">
+            Sector-Focused Solutions Built for Operational Reality.
+          </h1>
+          <p class="font-body text-body-xl text-sage-surface text-pretty max-w-2xl">
+            From industrial manufacturing plants and logistics hubs to commercial estates, healthcare, and public-sector organisations, we tailor our five divisions to each sector’s regulatory and operational demands.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED SECTOR SPOTLIGHTS -->
+    <section class="bg-sage-surface py-band border-b border-border-subtle">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl grid grid-cols-1 lg:grid-cols-3 gap-xl">
+        <div class="bg-surface border border-border-subtle rounded-md overflow-hidden flex flex-col">
+          <img src="/media/69617d5169bf.jpg" alt="Manufacturing and engineering sector" class="w-full h-52 object-cover">
+          <div class="p-xl flex flex-col gap-xs flex-1 justify-between">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-primary uppercase">Sector 01</span>
+              <h2 class="font-headline text-headline-xs text-on-surface">Manufacturing &amp; Engineering</h2>
+              <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Plant downtime, layout bottlenecks, CapEx risk, and fragmented IT/OT.</p>
+              <p class="font-body text-body-md text-body-ink"><strong>Services:</strong> Feasibility, factory layout, commissioning, CMMS/MES, and ISO 9001.</p>
+              <p class="font-body text-body-md text-body-ink"><strong>Benefits:</strong> Faster operational readiness and controlled production costs.</p>
+            </div>
+            <a href="/contact" class="pt-md inline-flex items-center gap-xs text-primary font-label text-label-md hover:text-primary-hover">
+              <span>Discuss Manufacturing</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-border-subtle rounded-md overflow-hidden flex flex-col">
+          <img src="/media/6afb23520bae.jpg" alt="Warehousing and logistics sector" class="w-full h-52 object-cover">
+          <div class="p-xl flex flex-col gap-xs flex-1 justify-between">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-primary uppercase">Sector 04</span>
+              <h2 class="font-headline text-headline-xs text-on-surface">Warehousing &amp; Logistics</h2>
+              <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Material flow efficiency, high-bay safety, and 24/7 facility uptime.</p>
+              <p class="font-body text-body-md text-body-ink"><strong>Services:</strong> WMS/network infrastructure, H&amp;S audits, hard FM, and lifecycle planning.</p>
+              <p class="font-body text-body-md text-body-ink"><strong>Benefits:</strong> Safer distribution centres with predictable maintenance budgets.</p>
+            </div>
+            <a href="/contact" class="pt-md inline-flex items-center gap-xs text-primary font-label text-label-md hover:text-primary-hover">
+              <span>Discuss Logistics</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-surface border border-border-subtle rounded-md overflow-hidden flex flex-col">
+          <img src="/media/4b72c96a40c8.jpg" alt="Commercial property sector" class="w-full h-52 object-cover">
+          <div class="p-xl flex flex-col gap-xs flex-1 justify-between">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-primary uppercase">Sector 03</span>
+              <h2 class="font-headline text-headline-xs text-on-surface">Commercial Property</h2>
+              <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Rising energy costs, statutory compliance gaps, and multi-vendor friction.</p>
+              <p class="font-body text-body-md text-body-ink"><strong>Services:</strong> Integrated FM, CAFM helpdesk, asset surveys, and energy optimisation.</p>
+              <p class="font-body text-body-md text-body-ink"><strong>Benefits:</strong> Single-contract accountability and protected asset value.</p>
+            </div>
+            <a href="/contact" class="pt-md inline-flex items-center gap-xs text-primary font-label text-label-md hover:text-primary-hover">
+              <span>Discuss Commercial FM</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL 10 INDUSTRIES DIRECTORY -->
+    <section class="bg-surface py-band">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-xxxl">
+        <div class="max-w-2xl flex flex-col gap-sm">
+          <span class="font-label text-label-md text-primary uppercase">Complete Sector Coverage</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Ten Core Industries We Support
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+          <article class="bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">2. Construction &amp; Infrastructure</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> CDM 2015 duty-holder compliance, contractor coordination, and pre-construction risk.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Principal Designer support, construction phase plan reviews, and H&amp;S files that keep projects compliant and on schedule.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on Construction &amp; CDM →</a>
+          </article>
+
+          <article class="bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">5. Healthcare</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Strict hygiene standards, water/fire safety compliance, and zero-downtime clinical IT.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Statutory compliance registers, specialist soft/hard FM, and resilient network support protecting patient environments.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on Healthcare Facilities →</a>
+          </article>
+
+          <article class="bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">6. Education</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Ageing campus fabric, safeguarding-aligned site services, and tight estate budgets.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Planned preventative maintenance, lifecycle replacement planning, and managed campus IT infrastructure.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on Education Estates →</a>
+          </article>
+
+          <article class="bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">7. Retail &amp; Commercial Organisations</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Multi-site consistency, rapid reactive repairs, and distributed IT/POS reliability.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Multi-site FM helpdesk, SLA-backed reactive response, and centralised IT managed services.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on Multi-Site Retail →</a>
+          </article>
+
+          <article class="bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">8. Public Sector</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Audit transparency, social value, carbon reduction targets, and procurement rigour.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Tender specification support, ISO 14001/45001 alignment, and KPI-driven contract governance.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on Public Sector Delivery →</a>
+          </article>
+
+          <article class="bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">9. SMEs &amp; Start-ups</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Scaling operations without the overhead of full-time IT, HSE, and engineering teams.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Flexible retainers, Microsoft 365/cloud setup, workplace H&amp;S policies, and start-up feasibility.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on SME Growth →</a>
+          </article>
+
+          <article class="md:col-span-2 bg-surface-subtle border border-border-subtle rounded-md p-xl flex flex-col gap-sm">
+            <h3 class="font-headline text-headline-xs text-on-surface">10. Property Development</h3>
+            <p class="font-body text-body-md text-body-ink"><strong>Challenges:</strong> Bridging design-stage CDM compliance with post-handover operational FM readiness.</p>
+            <p class="font-body text-body-md text-body-ink"><strong>Services &amp; Benefits:</strong> Pre-construction advice, FM mobilisation strategies, asset registers, and lifecycle cost modelling from day one.</p>
+            <a href="/contact" class="text-primary font-label text-label-md hover:underline self-start">Consult on Property Development →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-primary text-on-primary py-band">
+      <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-xl">
+        <div class="max-w-2xl flex flex-col gap-sm">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">
+            Need Sector-Specific Technical Advice?
+          </h2>
+          <p class="font-body text-body-lg text-sage-surface text-pretty">
+            Tell us about your facility, compliance obligations, or expansion plans and we will connect you with the right division lead.
+          </p>
+        </div>
+        <a href="/contact" class="inline-flex items-center justify-center gap-xs rounded-full bg-surface text-on-surface px-xl py-sm hover:bg-sage-surface transition-colors font-label text-label-lg shrink-0">
+          <span>Request a Consultation</span>
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER (Shell Parity) -->
+  <footer class="bg-dark-band text-on-dark-band pt-band pb-xxxl border-t border-border-subtle/20">
+    <div class="max-w-7xl mx-auto px-md lg:px-xl flex flex-col gap-xxxl">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-xxxl">
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center gap-sm">
+            <div class="w-11 h-11 rounded-xs bg-sage-surface overflow-hidden flex items-center justify-center shrink-0">
+              <img src="/brand/logo-78f35b5a5174.png" alt="Charos Services Limited logo" class="w-full h-full object-contain">
+            </div>
+            <div>
+              <p class="font-headline text-label-lg text-on-dark-band">CHAROS SERVICES LIMITED</p>
+              <p class="font-caption text-caption text-sage-surface">One Business. Multiple Disciplines.</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-sage-surface/80">Integrated consultancy, facilities management, technical services and manufacturing solutions from concept through ongoing operations.</p>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <h3 class="font-headline text-label-lg text-on-dark-band">Service Divisions</h3>
+          <ul class="flex flex-col gap-xs font-body text-body-md text-sage-surface/80">
+            <li><a href="/services/it-digital" class="hover:text-on-dark-band transition-colors">IT &amp; Digital Consultancy</a></li>
+            <li><a href="/services/health-safety" class="hover:text-on-dark-band transition-colors">Health, Safety &amp; CDM</a></li>
+            <li><a href="/services/fm-consultancy" class="hover:text-on-dark-band transition-colors">Facilities Management Consultancy</a></li>
+            <li><a href="/services/integrated-fm" class="hover:text-on-dark-band transition-colors">Integrated Facilities Management</a></li>
+            <li><a href="/services/manufacturing" class="hover:text-on-dark-band transition-colors">Manufacturing &amp; Engineering</a></li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <h3 class="font-headline text-label-lg text-on-dark-band">Quick Links</h3>
+          <ul class="flex flex-col gap-xs font-body text-body-md text-sage-surface/80">
+            <li><a href="/about" class="hover:text-on-dark-band transition-colors">About Us</a></li>
+            <li><a href="#top" class="hover:text-on-dark-band transition-colors">Industries We Serve</a></li>
+            <li><a href="/projects" class="hover:text-on-dark-band transition-colors">Projects &amp; Case Studies</a></li>
+            <li><a href="/insights" class="hover:text-on-dark-band transition-colors">Insights &amp; Resources</a></li>
+            <li><a href="/#compliance" class="hover:text-on-dark-band transition-colors">Quality &amp; Compliance</a></li>
+            <li><a href="/contact" class="hover:text-on-dark-band transition-colors">Request a Consultation</a></li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-sm">
+          <h3 class="font-headline text-label-lg text-on-dark-band">Corporate Details</h3>
+          <ul class="flex flex-col gap-xs font-body text-body-md text-sage-surface/80">
+            <li>Reg No: [Insert Registration Number]</li>
+            <li>Office: Mataab Business Centre, 11 Henley Street, Birmingham, B11 1JB, United Kingdom</li>
+            <li>Email: info@charosservices.co.uk</li>
+            <li>Tel: +447863192306</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-xl border-t border-border-subtle/20 flex flex-col sm:flex-row items-center justify-between gap-md">
+        <p class="font-caption text-caption text-sage-surface/70">© 2026 Charos Services Limited. All rights reserved.</p>
+        <div class="flex items-center gap-lg font-caption text-caption text-sage-surface/80">
+          <a href="/privacy-policy" class="hover:text-on-dark-band">Privacy Policy</a>
+          <a href="/cookie-policy" class="hover:text-on-dark-band">Cookie Policy</a>
+          <a href="/terms-and-conditions" class="hover:text-on-dark-band">Terms &amp; Conditions</a>
+          <a href="#top" aria-label="Back to top" class="inline-flex items-center gap-xxs text-on-dark-band hover:text-sage-surface"><span>Top</span><span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>

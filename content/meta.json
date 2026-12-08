@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "home",
+    "route": "/",
+    "title": "Charos Services Limited — Integrated Consultancy, FM & Manufacturing Solutions",
+    "description": "Charos Services Limited is a multidisciplinary consultancy and operational services business across IT, Health & Safety, CDM, Facilities Management, and Manufacturing Development."
+  },
+  {
+    "slug": "about",
+    "route": "/about",
+    "title": "About Us — Charos Services Limited",
+    "description": "Learn about Charos Services Limited, our multidisciplinary business model, vision, mission, core values, and leadership structure."
+  },
+  {
+    "slug": "services",
+    "route": "/services",
+    "title": "Our Services — Charos Services Limited",
+    "description": "Explore all five divisions of Charos Services Limited: IT & Digital Consultancy, Health, Safety & CDM, FM Consultancy, Integrated FM Operations, and Manufacturing Start-Up Consultancy."
+  },
+  {
+    "slug": "industries",
+    "route": "/industries",
+    "title": "Industries — Charos Services Limited",
+    "description": "Sector-specific technical consultancy, facilities management, HSE/CDM, IT, and manufacturing solutions across 10 industries."
+  },
+  {
+    "slug": "projects",
+    "route": "/projects",
+    "title": "Projects & Case Studies — Charos Services Limited",
+    "description": "Demonstration project portfolio showcasing Charos Services Limited capabilities across IT, HSE/CDM, Facilities Management, Engineering, Manufacturing, and Construction."
+  },
+  {
+    "slug": "insights",
+    "route": "/insights",
+    "title": "Insights & Resources — Charos Services Limited",
+    "description": "Technical articles, compliance briefings, and operational insights across IT, Health & Safety, CDM, Facilities Management, and Manufacturing."
+  },
+  {
+    "slug": "contact",
+    "route": "/contact",
+    "title": "Contact & Consultation — Charos Services Limited",
+    "description": "Request a consultation with Charos Services Limited across IT & Digital, Health & Safety & CDM, Facilities Management, and Manufacturing Engineering."
+  },
+  {
+    "slug": "it-digital",
+    "route": "/services/it-digital",
+    "title": "IT & Digital Technology Consultancy — Charos Services Limited",
+    "description": ""
+  },
+  {
+    "slug": "health-safety",
+    "route": "/services/health-safety",
+    "title": "Health, Safety, Environmental & CDM Consultancy — Charos Services Limited",
+    "description": ""
+  },
+  {
+    "slug": "fm-consultancy",
+    "route": "/services/fm-consultancy",
+    "title": "Facilities Management Consultancy — Charos Services Limited",
+    "description": ""
+  },
+  {
+    "slug": "integrated-fm",
+    "route": "/services/integrated-fm",
+    "title": "Integrated Facilities Management Operations — Charos Services Limited",
+    "description": ""
+  },
+  {
+    "slug": "manufacturing",
+    "route": "/services/manufacturing",
+    "title": "Manufacturing Start-Up & Engineering Consultancy — Charos Services Limited",
+    "description": ""
+  },
+  {
+    "slug": "privacy-policy",
+    "route": "/privacy-policy",
+    "title": "Privacy Policy — Charos Services Limited",
+    "description": "How Charos Services Limited uses personal information collected through this website and consultation enquiries."
+  },
+  {
+    "slug": "cookie-policy",
+    "route": "/cookie-policy",
+    "title": "Cookie Policy — Charos Services Limited",
+    "description": "How Charos Services Limited uses cookies and similar technologies, including the Google Maps embed on the contact page."
+  },
+  {
+    "slug": "terms-and-conditions",
+    "route": "/terms-and-conditions",
+    "title": "Terms & Conditions — Charos Services Limited",
+    "description": "Terms for using the Charos Services Limited website. Paid consultancy work is governed by a separate engagement contract."
+  }
+]
